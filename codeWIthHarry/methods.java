@@ -1,7 +1,8 @@
 public class methods {
 
 
-     //syntax for method
+     //syntax for method:
+  
     // datatype name(){ 
     //  body of method }
 
@@ -24,7 +25,11 @@ public class methods {
 
   System.out.println(c);
 
+
+  // a copy of a and b which is 7 & 8 are send to x & y which is in the method logic. so even if change value of x the value in main will not change 
    
+
+  // if the method has no return type you can write : static void methodname()
 
   }
   
