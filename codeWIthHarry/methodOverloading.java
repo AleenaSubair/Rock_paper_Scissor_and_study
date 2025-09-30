@@ -1,7 +1,7 @@
 public class methodOverloading {
 
-
-// methos overloading: Same name different parameter
+  
+// method overloading: Same name different parameter
 
 
 static void foo(){
